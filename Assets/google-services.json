@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766687044092",
+    "project_id": "anime-stack-smash",
+    "storage_bucket": "anime-stack-smash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766687044092:android:2451488d9d2282028f9279",
+        "android_client_info": {
+          "package_name": "com.AlphaCodeLabs.Anime_Stack_Smash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_-xH5c_BpqoOzn1p32szYfguUfpH2iJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
